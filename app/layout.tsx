@@ -38,6 +38,9 @@ export const metadata: Metadata = {
   },
   verification: {
     google: "M7NUGdzHnXP2Ftb6uVhH6W_W-anjf6ogxPGp3WYU4Ow",
+    other: {
+      "business-profile-verification": "_ld0OuEVwZojYdlajcza2SeSbaA1j-i6yZfrSN9QGfs",
+    },
   },
   description:
     "Forge accompagne les entreprises au Sénégal en digitalisation, marketing digital et infrastructure IT : sites web, applications, branding et réseaux sécurisés.",
